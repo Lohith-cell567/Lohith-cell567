@@ -20,6 +20,6 @@ Embedded Systems Intern experience at Emertxe.
 - NPTEL Digital Circuits (Elite, Top 5%)
 
 ## 📫 Connect
-- [LinkedIn](https://www.linkedin.com/in/slohith-978297382)
+- [LinkedIn] www.linkedin.com/in/s-lohith-978297382
 - Email: ls1591@srmist.edu.in
 - Open to internships
